@@ -1,45 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:19:04.233703+00:00",
+  "generated_at": "2026-11-29T03:36:10.117193+00:00",
   "timezone": "America/New_York",
   "test_data": false,
   "carriers": {
     "ups": {
       "service": "UPS Domestic Ground",
       "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-      "last_attempt_at": "2026-11-28T20:19:04.233703+00:00",
+      "last_attempt_at": "2026-11-29T03:36:10.117193+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
           "effective_through": "2026-11-22",
           "amount": 30.0,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-11-23",
+          "effective_through": "2026-11-29",
+          "amount": 29.5,
+          "unit": "percent"
+        },
+        {
+          "effective_from": "2026-11-30",
+          "effective_through": "2026-12-06",
+          "amount": 29.0,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-11-18T14:02:52+00:00",
-      "status": "check_failed",
-      "error": "ValueError: No recognizable published-rate table; refusing to guess"
+      "verified_at": "2026-11-29T03:35:37.8977587+00:00",
+      "status": "reviewed_fallback",
+      "error": "ValueError: No recognizable published-rate table; refusing to guess",
+      "verification_method": "browser_review",
+      "warnings": [
+        "Automatic source check unavailable; using dated browser-reviewed record."
+      ],
+      "note": "Official table checked in browser; automatic source check unavailable. Expires at the published period end."
     },
     "fedex": {
       "service": "FedEx Ground / Home Delivery",
       "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-      "last_attempt_at": "2026-11-28T20:19:04.233703+00:00",
+      "last_attempt_at": "2026-11-29T03:36:10.117193+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
           "effective_through": "2026-11-22",
           "amount": 30.0,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-11-23",
+          "effective_through": "2026-11-29",
+          "amount": 29.5,
+          "unit": "percent"
+        },
+        {
+          "effective_from": "2026-11-30",
+          "effective_through": "2026-12-06",
+          "amount": 28.75,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-11-18T14:02:52+00:00",
-      "status": "check_failed",
-      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.c972cd17.1795897159.cdfcf324 For assistance with yo"
+      "verified_at": "2026-11-29T03:35:37.8977587+00:00",
+      "status": "reviewed_fallback",
+      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.4918d017.1795923372.23b277e0 For assistance with yo",
+      "verification_method": "browser_review",
+      "warnings": [
+        "Automatic source check unavailable; using dated browser-reviewed record."
+      ],
+      "note": "Official table checked in browser; automatic source check unavailable. Expires at the published period end."
     },
     "ontrac": {
       "service": "OnTrac national diesel-based schedule",
       "source_url": "https://www.ontrac.com/surchargesandrates/",
-      "last_attempt_at": "2026-11-28T20:19:04.233703+00:00",
+      "last_attempt_at": "2026-11-29T03:36:10.117193+00:00",
       "records": [
         {
           "effective_from": "2026-08-24",
@@ -132,15 +166,15 @@
           "unit": "percent"
         }
       ],
-      "verified_at": "2026-11-28T20:19:04.233703+00:00",
-      "source_sha256": "758d8a9af728ed1fb69fef50017ec18a9cfcbe277eacb39b01043c432fd67c8f",
+      "verified_at": "2026-11-29T03:36:10.117193+00:00",
+      "source_sha256": "1744f8493f71d51a50e366786eba75ca6b437ca1798528de0c9fb64bfec988dc",
       "warnings": [],
       "status": "verified"
     },
     "dhl": {
       "service": "DHL eCommerce domestic",
       "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-      "last_attempt_at": "2026-11-28T20:19:04.233703+00:00",
+      "last_attempt_at": "2026-11-29T03:36:10.117193+00:00",
       "records": [
         {
           "effective_from": "2026-11-01",
@@ -150,7 +184,7 @@
           "minimum_chargeable_lb": 1
         }
       ],
-      "verified_at": "2026-11-18T14:02:52+00:00",
+      "verified_at": "2026-11-18T09:02:52-05:00",
       "status": "reviewed_fallback",
       "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
       "verification_method": "browser_review",
