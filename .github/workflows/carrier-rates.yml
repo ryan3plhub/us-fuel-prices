@@ -25,21 +25,32 @@ jobs:
           python -m pip install beautifulsoup4==4.14.2 playwright==1.56.0 tzdata==2025.2
       - name: Verify parser fixtures
         run: python -m unittest test_carrier_rates.py -v
-      - name: Read official published rates
-        id: scrape
-        continue-on-error: true
-        run: python carrier_rates.py
-      - name: Publish successful checks and failure status
+      - name: Regenerate and publish the carrier feed
+        id: publish
         run: |
-          test -f carrier_rates.json
           git config user.name 'GitHub Actions'
           git config user.email 'github-actions@github.com'
-          git add carrier_rates.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout --detach FETCH_HEAD
+
+            scrape_status=0
+            python carrier_rates.py || scrape_status=$?
+            if [ "$scrape_status" -gt 1 ] || git diff --quiet -- carrier_rates.json; then
+              echo 'The carrier checker did not produce a new feed.'
+              exit 1
+            fi
+
+            git add carrier_rates.json
             git commit -m 'Update verified carrier fuel schedules'
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:refs/heads/main; then
+              echo "scrape_status=$scrape_status" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+
+            echo "Publish attempt $attempt failed. Regenerate from the latest branch before retrying."
+          done
+          exit 1
       - name: Keep diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -47,7 +58,7 @@ jobs:
           name: carrier-rate-check
           path: carrier_rates.json
       - name: Flag failed checks for workflow notifications
-        if: steps.scrape.outcome == 'failure'
+        if: steps.publish.outputs.scrape_status == '1'
         run: |
           echo 'A carrier source failed or published conflicting data. Check the run log; rates were not guessed.'
           exit 1
