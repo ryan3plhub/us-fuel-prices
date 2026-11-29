@@ -1,7 +1,7 @@
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import requests
 from bs4 import BeautifulSoup
@@ -10,7 +10,18 @@ EIA_URL = "https://www.eia.gov/petroleum/gasdiesel/"
 
 # Keys that aren't a date column -- so we ignore them when deciding
 # whether the data is "new".
-NON_DATE_KEYS = {"region", "date_scraped", "week ago", "year ago", "2 year ago"}
+NON_DATE_KEYS = {"region", "date_scraped", "week ago", "year ago", "2 year ago", "weekly_history"}
+
+
+def merge_diesel_history(data, existing):
+    history = dict(existing.get("weekly_history", {}))
+    for key, value in data.items():
+        if key not in NON_DATE_KEYS:
+            day = datetime.strptime(key, "%m/%d/%y").date().isoformat()
+            history[day] = float(value)
+    latest = datetime.strptime(max(history), "%Y-%m-%d").date()
+    cutoff = (latest - timedelta(days=770)).isoformat()
+    return {day: history[day] for day in sorted(history) if cutoff <= day}
 
 
 def fetch_eia():
@@ -118,7 +129,7 @@ def has_real_change(new_data, existing):
     """
     new_dates = {k: v for k, v in new_data.items() if k not in NON_DATE_KEYS}
     old_dates = {k: v for k, v in existing.items() if k not in NON_DATE_KEYS}
-    return new_dates != old_dates
+    return new_dates != old_dates or new_data.get("weekly_history") != existing.get("weekly_history")
 
 
 def save_if_new(data, filename):
@@ -147,6 +158,9 @@ if __name__ == "__main__":
         print(f"ERROR: scrape failed: {e}", file=sys.stderr)
         sys.exit(1)
 
+    result["diesel"]["weekly_history"] = merge_diesel_history(
+        result["diesel"], load_existing("diesel_prices.json")
+    )
     diesel_updated = save_if_new(result["diesel"], "diesel_prices.json")
     gasoline_updated = save_if_new(result["gasoline"], "gasoline_prices.json")
 
