@@ -1,7 +1,7 @@
 {
   "ups": {
     "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-    "verified_at": "2026-11-29T03:35:37.8977587+00:00",
+    "verified_at": "2026-11-28T22:35:37.8977587-05:00",
     "verification_method": "browser_review",
     "records": [
       {
@@ -26,7 +26,7 @@
   },
   "fedex": {
     "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-    "verified_at": "2026-11-29T03:35:37.8977587+00:00",
+    "verified_at": "2026-11-28T22:35:37.8977587-05:00",
     "verification_method": "browser_review",
     "records": [
       {
@@ -51,12 +51,33 @@
   },
   "dhl": {
     "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-    "verified_at": "2026-11-18T09:02:52-05:00",
+    "verified_at": "2026-11-29T03:47:09.4863979+00:00",
     "verification_method": "browser_review",
     "records": [
       {
+        "effective_from": "2026-09-01",
+        "effective_through": "2026-09-30",
+        "amount": 0.29,
+        "unit": "usd_per_lb",
+        "minimum_chargeable_lb": 1
+      },
+      {
+        "effective_from": "2026-10-01",
+        "effective_through": "2026-10-31",
+        "amount": 0.3,
+        "unit": "usd_per_lb",
+        "minimum_chargeable_lb": 1
+      },
+      {
         "effective_from": "2026-11-01",
         "effective_through": "2026-11-30",
+        "amount": 0.32,
+        "unit": "usd_per_lb",
+        "minimum_chargeable_lb": 1
+      },
+      {
+        "effective_from": "2026-12-01",
+        "effective_through": "2026-12-31",
         "amount": 0.32,
         "unit": "usd_per_lb",
         "minimum_chargeable_lb": 1
