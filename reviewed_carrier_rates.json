@@ -1,7 +1,7 @@
 {
   "ups": {
     "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-    "verified_at": "2026-11-28T22:35:37.8977587-05:00",
+    "verified_at": "2026-12-04T22:00:06.9915970+00:00",
     "verification_method": "browser_review",
     "records": [
       {
@@ -21,12 +21,18 @@
         "effective_through": "2026-12-06",
         "amount": 29.0,
         "unit": "percent"
+      },
+      {
+        "effective_from": "2026-12-07",
+        "effective_through": "2026-12-13",
+        "amount": 28.75,
+        "unit": "percent"
       }
     ]
   },
   "fedex": {
     "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-    "verified_at": "2026-11-28T22:35:37.8977587-05:00",
+    "verified_at": "2026-12-04T22:00:06.9915970+00:00",
     "verification_method": "browser_review",
     "records": [
       {
@@ -46,12 +52,18 @@
         "effective_through": "2026-12-06",
         "amount": 28.75,
         "unit": "percent"
+      },
+      {
+        "effective_from": "2026-12-07",
+        "effective_through": "2026-12-13",
+        "amount": 28.75,
+        "unit": "percent"
       }
     ]
   },
   "dhl": {
     "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-    "verified_at": "2026-11-29T03:47:09.4863979+00:00",
+    "verified_at": "2026-11-28T22:47:09.4863979-05:00",
     "verification_method": "browser_review",
     "records": [
       {
