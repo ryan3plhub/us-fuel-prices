@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:19:51.213154+00:00",
+  "generated_at": "2026-12-11T05:58:21.058292+00:00",
   "timezone": "America/New_York",
   "test_data": false,
   "carriers": {
     "ups": {
       "service": "UPS Domestic Ground",
       "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-      "last_attempt_at": "2026-12-10T03:19:51.213154+00:00",
+      "last_attempt_at": "2026-12-11T05:58:21.058292+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -46,7 +46,7 @@
     "fedex": {
       "service": "FedEx Ground / Home Delivery",
       "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-      "last_attempt_at": "2026-12-10T03:19:51.213154+00:00",
+      "last_attempt_at": "2026-12-11T05:58:21.058292+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -75,7 +75,7 @@
       ],
       "verified_at": "2026-12-04T22:00:06.9915970+00:00",
       "status": "reviewed_fallback",
-      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.720f3417.1796872800.1650512 For assistance with you",
+      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.936bdc17.1796968717.a9b402e For assistance with you",
       "verification_method": "browser_review",
       "warnings": [
         "Automatic source check unavailable; using dated browser-reviewed record."
@@ -85,7 +85,7 @@
     "ontrac": {
       "service": "OnTrac national diesel-based schedule",
       "source_url": "https://www.ontrac.com/surchargesandrates/",
-      "last_attempt_at": "2026-12-10T03:19:51.213154+00:00",
+      "last_attempt_at": "2026-12-11T05:58:21.058292+00:00",
       "records": [
         {
           "effective_from": "2026-09-07",
@@ -178,15 +178,15 @@
           "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-10T03:19:51.213154+00:00",
-      "source_sha256": "62e82efcb1eaf99adaca06561ca76c64bc92b0cfb9c908186bde8868d4764b0d",
+      "verified_at": "2026-12-11T05:58:21.058292+00:00",
+      "source_sha256": "f2d3de8f2a69baa871882d7b17695f95d546703abcc000c4faacfdb11df30bdb",
       "warnings": [],
       "status": "verified"
     },
     "dhl": {
       "service": "DHL eCommerce domestic",
       "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-      "last_attempt_at": "2026-12-10T03:19:51.213154+00:00",
+      "last_attempt_at": "2026-12-11T05:58:21.058292+00:00",
       "records": [
         {
           "effective_from": "2026-09-01",
