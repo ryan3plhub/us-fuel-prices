@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:45:45.937736+00:00",
+  "generated_at": "2026-12-18T22:00:01.097641+00:00",
   "timezone": "America/New_York",
   "test_data": false,
   "carriers": {
     "ups": {
       "service": "UPS Domestic Ground",
       "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-      "last_attempt_at": "2026-12-18T17:45:45.937736+00:00",
+      "last_attempt_at": "2026-12-18T22:00:01.097641+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -38,9 +38,15 @@
           "effective_through": "2026-12-20",
           "amount": 28.75,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-12-21",
+          "effective_through": "2026-12-27",
+          "amount": 28.5,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-11T21:58:25.8832337+00:00",
+      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
       "status": "reviewed_fallback",
       "error": "ValueError: No recognizable published-rate table; refusing to guess",
       "verification_method": "browser_review",
@@ -52,7 +58,7 @@
     "fedex": {
       "service": "FedEx Ground / Home Delivery",
       "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-      "last_attempt_at": "2026-12-18T17:45:45.937736+00:00",
+      "last_attempt_at": "2026-12-18T22:00:01.097641+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -83,11 +89,17 @@
           "effective_through": "2026-12-20",
           "amount": 28.5,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-12-21",
+          "effective_through": "2026-12-27",
+          "amount": 28.25,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-11T21:58:25.8832337+00:00",
+      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
       "status": "reviewed_fallback",
-      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.4e3f2217.1797615956.3faa7f2 For assistance with you",
+      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.90c83017.1797631208.1ec26ba8 For assistance with yo",
       "verification_method": "browser_review",
       "warnings": [
         "Automatic source check unavailable; using dated browser-reviewed record."
@@ -97,7 +109,7 @@
     "ontrac": {
       "service": "OnTrac national diesel-based schedule",
       "source_url": "https://www.ontrac.com/surchargesandrates/",
-      "last_attempt_at": "2026-12-18T17:45:45.937736+00:00",
+      "last_attempt_at": "2026-12-18T22:00:01.097641+00:00",
       "records": [
         {
           "effective_from": "2026-09-14",
@@ -190,15 +202,15 @@
           "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-18T17:45:45.937736+00:00",
-      "source_sha256": "ddba7b38bd7cdcbce1a96d8829a7c6c91ae28bdbcb1d482642fe98724de2b8ed",
+      "verified_at": "2026-12-18T22:00:01.097641+00:00",
+      "source_sha256": "56a758d791b1f2b29eefffe3df9c5bbf262f5575dbd812ae41a2cab81fc13948",
       "warnings": [],
       "status": "verified"
     },
     "dhl": {
       "service": "DHL eCommerce domestic",
       "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-      "last_attempt_at": "2026-12-18T17:45:45.937736+00:00",
+      "last_attempt_at": "2026-12-18T22:00:01.097641+00:00",
       "records": [
         {
           "effective_from": "2026-09-01",
@@ -227,9 +239,16 @@
           "amount": 0.32,
           "unit": "usd_per_lb",
           "minimum_chargeable_lb": 1
+        },
+        {
+          "effective_from": "2027-01-01",
+          "effective_through": "2027-01-31",
+          "amount": 0.31,
+          "unit": "usd_per_lb",
+          "minimum_chargeable_lb": 1
         }
       ],
-      "verified_at": "2026-11-28T22:47:09.4863979-05:00",
+      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
       "status": "reviewed_fallback",
       "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
       "verification_method": "browser_review",
