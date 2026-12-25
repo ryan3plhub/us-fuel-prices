@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:49:52.554814+00:00",
+  "generated_at": "2026-12-25T21:58:18.363573+00:00",
   "timezone": "America/New_York",
   "test_data": false,
   "carriers": {
     "ups": {
       "service": "UPS Domestic Ground",
       "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-      "last_attempt_at": "2026-12-25T18:49:52.554814+00:00",
+      "last_attempt_at": "2026-12-25T21:58:18.363573+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -44,9 +44,15 @@
           "effective_through": "2026-12-27",
           "amount": 28.5,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-12-28",
+          "effective_through": "2027-01-03",
+          "amount": 28.25,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
+      "verified_at": "2026-12-25T21:58:03.9475897Z",
       "status": "reviewed_fallback",
       "error": "ValueError: No recognizable published-rate table; refusing to guess",
       "verification_method": "browser_review",
@@ -58,7 +64,7 @@
     "fedex": {
       "service": "FedEx Ground / Home Delivery",
       "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-      "last_attempt_at": "2026-12-25T18:49:52.554814+00:00",
+      "last_attempt_at": "2026-12-25T21:58:18.363573+00:00",
       "records": [
         {
           "effective_from": "2026-11-16",
@@ -95,11 +101,17 @@
           "effective_through": "2026-12-27",
           "amount": 28.25,
           "unit": "percent"
+        },
+        {
+          "effective_from": "2026-12-28",
+          "effective_through": "2027-01-03",
+          "amount": 28.0,
+          "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
+      "verified_at": "2026-12-25T21:58:03.9475897Z",
       "status": "reviewed_fallback",
-      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.9e51c317.1798224601.b16c9a25 For assistance with yo",
+      "error": "TimeoutError: Locator.wait_for: Timeout 30000ms exceeded. | Page: We're sorry, we can't process your request right now. It appears you don't have permission to view this webpage. Incident Number: 18.9e51c317.1798235906.b426a0df For assistance with yo",
       "verification_method": "browser_review",
       "warnings": [
         "Automatic source check unavailable; using dated browser-reviewed record."
@@ -109,7 +121,7 @@
     "ontrac": {
       "service": "OnTrac national diesel-based schedule",
       "source_url": "https://www.ontrac.com/surchargesandrates/",
-      "last_attempt_at": "2026-12-25T18:49:52.554814+00:00",
+      "last_attempt_at": "2026-12-25T21:58:18.363573+00:00",
       "records": [
         {
           "effective_from": "2026-09-21",
@@ -202,15 +214,15 @@
           "unit": "percent"
         }
       ],
-      "verified_at": "2026-12-25T18:49:52.554814+00:00",
-      "source_sha256": "bac7596db8045b88a9e7f1e2dd3b6c723ad69180dc7ae2c63e6843c204542164",
+      "verified_at": "2026-12-25T21:58:18.363573+00:00",
+      "source_sha256": "7f90c87c1a0dab422924ba5f19467e7b219dabd57ef36fc872d6f1361a493082",
       "warnings": [],
       "status": "verified"
     },
     "dhl": {
       "service": "DHL eCommerce domestic",
       "source_url": "https://www.dhl.com/us-en/home/ecommerce/business-help-center/surcharge-policies.html",
-      "last_attempt_at": "2026-12-25T18:49:52.554814+00:00",
+      "last_attempt_at": "2026-12-25T21:58:18.363573+00:00",
       "records": [
         {
           "effective_from": "2026-09-01",
@@ -248,7 +260,7 @@
           "minimum_chargeable_lb": 1
         }
       ],
-      "verified_at": "2026-12-18T21:59:44.5338348+00:00",
+      "verified_at": "2026-12-18T16:59:44.5338348-05:00",
       "status": "reviewed_fallback",
       "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
       "verification_method": "browser_review",
