@@ -1,7 +1,7 @@
 {
   "ups": {
     "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates/fuel-surcharges",
-    "verified_at": "2026-12-25T21:58:03.9475897Z",
+    "verified_at": "2027-01-01T22:05:07.7797983Z",
     "verification_method": "browser_review",
     "records": [
       {
@@ -45,12 +45,18 @@
         "effective_through": "2027-01-03",
         "amount": 28.25,
         "unit": "percent"
+      },
+      {
+        "effective_from": "2027-01-04",
+        "effective_through": "2027-01-10",
+        "amount": 28.0,
+        "unit": "percent"
       }
     ]
   },
   "fedex": {
     "source_url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
-    "verified_at": "2026-12-25T21:58:03.9475897Z",
+    "verified_at": "2027-01-01T22:05:07.7797983Z",
     "verification_method": "browser_review",
     "records": [
       {
@@ -92,6 +98,12 @@
       {
         "effective_from": "2026-12-28",
         "effective_through": "2027-01-03",
+        "amount": 28.0,
+        "unit": "percent"
+      },
+      {
+        "effective_from": "2027-01-04",
+        "effective_through": "2027-01-10",
         "amount": 28.0,
         "unit": "percent"
       }
